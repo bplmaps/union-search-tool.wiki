@@ -1,5 +1,7 @@
 # LMEC Union Search web component
 
+<img width="1552" alt="Screenshot 2025-05-01 at 2 51 59 PM" src="https://github.com/user-attachments/assets/a2d3ffbf-4aa6-49ff-998a-cc8d6f2a8d07" />
+
 Digitized historic objects at the LMEC are found on two major repository systems: the [Digital Collections portal](https://collections.leventhalmap.org) and [Internet Archive](https://archive.org/details/normanbleventhalmapcenter). Because these two repositories do not have a shared search system, this web component offers a shim to search both with a single keyword search. It does not offer access to advanced search queries.
 
 
